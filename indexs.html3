@@ -1,0 +1,16 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contoh Gambar di HTML</title>
+</head>
+<body>
+  <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar Candi Borobudur:</p>
+  <p>
+    <img src="https://www.gempar-news.com/wp-content/uploads/2024/05/1-Borobudur-by-CR-6.jpg" width="200" height="200"/>
+  </p>
+</body>
+ <a href="project1.html">menuju project1</a> <br>
+    <a href="project2.html">menuju project2</a> <br>
+</html>

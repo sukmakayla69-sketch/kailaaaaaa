@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+
+</table>
+</head>
+<body>
+  <h1 style="text-align: center;">
+    BIO DATA
+    <table border="1">
+  <tr>
+    <th>Nama</th>
+    <th>Kaila Sukma Ayu Saskia Putri</th>
+  </tr>
+  <tr>
+    <td>Kelas</td>
+    <td>XII 2</td>
+  </tr>
+  <tr>
+    <td>Alamat</td>
+    <td>Kp Cibuyutan</td>
+  </tr>
+    <tr>
+      <td>Hobi
+        <td>Lari</td>
+      </td>
+    </tr>
+</table>
+    <a href="project2.html">menuju project2</a> <br>
+    <a href="projek3.html">menuju projek3</a> <br>
+    
+    
+  </h1>
+</body>
+</html>

@@ -1,0 +1,36 @@
+DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>menu</title>
+</head>
+<body>
+  <h1>
+    menu
+   kaila sukma ayu saskia putri
+</head>
+  <h5>
+    BIODATA
+   <table border="1">
+  <tr>
+    <th> <a href="project1.html"><button>go</button></a></th>
+    <th>go projek 1</th>
+  </tr>
+  <tr>
+    <td> <a href="project2.html"><button>go</button></a></td>
+    <td>go projek 2</td>
+  </tr>
+  <tr>
+    <td> <a href="project3.html"><button>go</button></a></td>
+    <td>go projek 3</td>
+  </tr>
+ 
+        
+</table>
+    
+    
+    
+  </h1>
+</body>
+</html>
